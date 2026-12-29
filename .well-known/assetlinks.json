@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.gmallnasir86_dot.twa",
+        "sha256_cert_fingerprints": ["D8:CA:82:60:70:FC:89:57:49:3A:5A:D7:C7:7C:C7:57:18:A2:41:09:3E:6D:37:C4:56:D1:21:46:5D:90:1B:78"]
+      }
+    }]
